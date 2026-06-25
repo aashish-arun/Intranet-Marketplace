@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "marketplace-client-side-solution",
+    "id": "89d80a03-eecb-441c-990e-adbe8882fad2",
+    "version": "4.1.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "marketplace description"
+      },
+      "longDescription": {
+        "default": "marketplace description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "marketplace Feature",
+        "description": "The feature that activates elements of the marketplace solution.",
+        "id": "b490a005-355e-4b92-a816-4481eec21f87",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/marketplace.sppkg"
+  }
+}

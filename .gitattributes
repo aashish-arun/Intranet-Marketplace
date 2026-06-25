@@ -1,0 +1,2 @@
+# Treat everything as binary, Git won’t touch line endings
+* -text

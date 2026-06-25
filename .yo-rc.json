@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "20.20.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "marketplace",
+    "libraryId": "89d80a03-eecb-441c-990e-adbe8882fad2",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "marketplace",
+    "solutionShortDescription": "marketplace description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
